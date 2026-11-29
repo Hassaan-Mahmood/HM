@@ -70,3 +70,4 @@ CodeWithHarry is my guide for the React journey.
 Setting up the new 30-day plan, one day at a time.
 Evening session: concepts, night session: building.
 My premium portfolio is live on Netlify now.
+The GitHub snake animation is working on my profile.
