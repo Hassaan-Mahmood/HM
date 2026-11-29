@@ -72,3 +72,4 @@ Evening session: concepts, night session: building.
 My premium portfolio is live on Netlify now.
 The GitHub snake animation is working on my profile.
 Catching up on missed commits, keeping the streak.
+Friday done — the roadmap has officially begun.
