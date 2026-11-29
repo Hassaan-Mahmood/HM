@@ -54,3 +54,4 @@ Today I reviewed props and how data flows down.
 Building in public, one small commit at a time.
 Catching up on the 24th so the streak stays alive.
 Thursday morning, back to learning React.
+Today I asked for the day's namaz times first.
