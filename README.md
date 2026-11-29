@@ -60,3 +60,4 @@ Supabase setup is the next step for the teacher task.
 Small commits keep the daily habit alive.
 Practising React components and props again.
 Every day I learn a little more JavaScript.
+Building my portfolio and skills for a junior role.
