@@ -65,3 +65,4 @@ Keep going, even on busy days.
 Thursday done — tomorrow I keep learning.
 Friday morning, Day 1 of the new roadmap starts today.
 Four hours of learning planned: evening and night sessions.
+Today I learn React basics and build a small project.
