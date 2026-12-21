@@ -190,3 +190,4 @@ Small steps today lead to big results tomorrow.
 Consistency is the key to success.
 Every project teaches something new.
 Hard work always brings good outcomes.
+Focus on progress, not perfection.
