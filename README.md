@@ -198,3 +198,4 @@ Consistency turns small daily effort into real progress.
 Learning React step by step makes difficult concepts easier.
 Clean code is easier to read, fix, and improve.
 Every project teaches a new practical lesson.
+Practice today builds confidence for tomorrow.
