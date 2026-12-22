@@ -202,3 +202,4 @@ Practice today builds confidence for tomorrow.
 Good developers keep learning and keep building.
 Small improvements every day create strong skills.
 Patience and hard work always bring results.
+Focus on one task and finish it properly.
