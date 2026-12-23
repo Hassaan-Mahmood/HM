@@ -206,3 +206,4 @@ Focus on one task and finish it properly.
 Daily coding practice keeps the mind sharp.
 Learning a little every day builds strong skills over time.
 Good developers read code as much as they write code.
+React components make user interfaces easier to manage.
