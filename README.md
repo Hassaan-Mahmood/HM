@@ -208,3 +208,4 @@ Learning a little every day builds strong skills over time.
 Good developers read code as much as they write code.
 React components make user interfaces easier to manage.
 Practice turns difficult concepts into simple habits.
+Clean code is easier to fix and improve later.
