@@ -211,3 +211,4 @@ Practice turns difficult concepts into simple habits.
 Clean code is easier to fix and improve later.
 Every project teaches something new about problem solving.
 Consistency matters more than speed in learning.
+Debugging is part of development, not a failure.
