@@ -214,3 +214,4 @@ Consistency matters more than speed in learning.
 Debugging is part of development, not a failure.
 Small daily progress leads to big results.
 Keep building, keep learning, and never give up.
+Today I attended an AWS session and learned about shift left testing.
