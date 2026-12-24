@@ -220,3 +220,4 @@ Attending tech sessions helps me learn new terms.
 React practice is making frontend concepts clearer.
 Exam preparation needs daily revision and focus.
 Small daily progress is better than no progress.
+Good questions help me understand difficult topics.
