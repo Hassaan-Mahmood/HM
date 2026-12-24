@@ -217,3 +217,4 @@ Keep building, keep learning, and never give up.
 Today I attended an AWS session and learned about shift left testing.
 Testing early saves time and money later.
 Attending tech sessions helps me learn new terms.
+React practice is making frontend concepts clearer.
