@@ -230,3 +230,4 @@ Exam preparation improves with daily focused study.
 React array methods like sort, filter, and map are very useful.
 Family time keeps the heart happy and the mind fresh.
 A holiday is a good chance to revise weak topics.
+Understanding definitions clearly helps in usul al-fiqh.
