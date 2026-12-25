@@ -227,3 +227,4 @@ Keep learning, keep building, and stay patient.
 Today I studied Tawzeeh and translated the matan carefully.
 Memorizing hadith with understanding makes revision easier.
 Exam preparation improves with daily focused study.
+React array methods like sort, filter, and map are very useful.
