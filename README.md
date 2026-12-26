@@ -238,3 +238,4 @@ Saturday study: Tawzeeh in the morning, hadith in the afternoon.
 Ghibah is saying what is true, buhtan is saying what is false.
 Silat al-rahim brings quick reward from Allah.
 False oaths destroy homes and blessings.
+Clean code and clean notes both save time later.
