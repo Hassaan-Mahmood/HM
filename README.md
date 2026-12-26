@@ -236,3 +236,4 @@ Small steps every day lead to big achievements.
 Keep learning, keep building, and trust Allah with the results.
 Saturday study: Tawzeeh in the morning, hadith in the afternoon.
 Ghibah is saying what is true, buhtan is saying what is false.
+Silat al-rahim brings quick reward from Allah.
