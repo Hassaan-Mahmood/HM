@@ -241,3 +241,4 @@ False oaths destroy homes and blessings.
 Clean code and clean notes both save time later.
 Revision before sleep makes memorization strong.
 React practice continues alongside exam preparation.
+Patience and consistency beat motivation alone.
