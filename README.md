@@ -234,3 +234,4 @@ Understanding definitions clearly helps in usul al-fiqh.
 Consistency in both study and coding brings success.
 Small steps every day lead to big achievements.
 Keep learning, keep building, and trust Allah with the results.
+Saturday study: Tawzeeh in the morning, hadith in the afternoon.
