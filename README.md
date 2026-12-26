@@ -239,3 +239,4 @@ Ghibah is saying what is true, buhtan is saying what is false.
 Silat al-rahim brings quick reward from Allah.
 False oaths destroy homes and blessings.
 Clean code and clean notes both save time later.
+Revision before sleep makes memorization strong.
