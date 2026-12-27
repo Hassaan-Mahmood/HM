@@ -250,3 +250,4 @@ A father's need can be met from his son's wealth with fairness.
 Understanding the matan first makes the sharh easier.
 Daily revision keeps weak topics from piling up.
 Good notes today save hours during exam week.
+React and madrasa study both need consistency.
