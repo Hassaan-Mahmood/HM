@@ -251,3 +251,4 @@ Understanding the matan first makes the sharh easier.
 Daily revision keeps weak topics from piling up.
 Good notes today save hours during exam week.
 React and madrasa study both need consistency.
+Sleep on time so Fajr and study both stay strong.
