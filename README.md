@@ -248,3 +248,4 @@ Sunday study: Tawzeeh, Jalalayn and hadith revision together.
 Parents' happiness comes before extra deeds.
 A father's need can be met from his son's wealth with fairness.
 Understanding the matan first makes the sharh easier.
+Daily revision keeps weak topics from piling up.
