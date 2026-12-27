@@ -244,3 +244,4 @@ React practice continues alongside exam preparation.
 Patience and consistency beat motivation alone.
 Every day counts until the January exams.
 Keep going, one page and one commit at a time.
+Sunday study: Tawzeeh, Jalalayn and hadith revision together.
